@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🛍️ DP Shops</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"><h1>🛍️ DP Shops</h1></div>
+
+    <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+            <a href="#" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="content" id="home">
+    <h1>New Arrivals For Men & Women</h1>
+    <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<h1 class="pheading" id="products">Our Latest Products</h1>
+
+<section class="sec">
+<div class="products" id="product-container"></div>
+</section>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cart-panel">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total: $<span id="cart-total">0</span></h3>
+    <button onclick="toggleCart()">Close</button>
+</div>
+
+<!-- ORDER FORM -->
+<section id="order">
+<center>
+<form>
+    <h2>Place Your Order</h2>
+    <input type="text" placeholder="First Name" required><br><br>
+    <input type="text" placeholder="Last Name" required><br><br>
+    <input type="text" placeholder="Address" required><br><br>
+    <input type="tel" placeholder="Phone Number" required><br><br>
+    <input type="email" placeholder="Email" required><br><br>
+    <input type="submit" value="Submit Order">
+</form>
+</center>
+</section>
+
+<footer id="contact">
+    <p>Copyright © 🛍️ DP Shops</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
